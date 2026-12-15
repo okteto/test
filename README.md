@@ -3,7 +3,7 @@
 ## Automate your development workflows using Github Actions and Okteto
 
 GitHub Actions gives you the flexibility to build automated software development workflows. With GitHub Actions for Okteto you can create workflows to build, deploy and update your applications in [Okteto](https://okteto.com).
-Follow [this tutorial](https://okteto.com/docs/cloud/preview-environments/preview-environments-github/) for a full preview environment configuration sample.
+Follow [this tutorial](https://www.okteto.com/docs/previews/using-github-actions/) for a full preview environment configuration sample.
 
 Try Okteto for free for 30 days, no credit card required. [Start your 30-day trial now](https://www.okteto.com/free-trial/)!
 
